@@ -2,12 +2,11 @@ class Solution {
 public:
     void sortColors(vector<int>& a) {
         int n = a.size();
-        int low = 0, mid = 0;
+        int low = 0 , mid = 0;
         int high = n-1;
-
         while(mid <= high){
             if(a[mid] == 0){
-                swap(a[low], a[mid]);
+                swap(a[mid] , a[low]);
                 low++;
                 mid++;
             }
@@ -15,7 +14,7 @@ public:
                 mid++;
             }
             else{
-                swap(a[mid], a[high]);
+                swap(a[mid] , a[high]);
                 high--;
             }
         }
