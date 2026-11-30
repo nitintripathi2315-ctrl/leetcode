@@ -1,6 +1,6 @@
 # Write your MySQL query statement below
 SELECT
-     DISTINCT employee_id , department_id
+     employee_id , department_id
 FROM
     Employee 
 WHERE employee_id IN (
